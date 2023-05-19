@@ -5,7 +5,7 @@ Yelp-Clone is a yelp clone where users can find and review restaurants. You can 
 ### 1.Hosting 1 day
 
 ### 2.New account creation, login, and guest/demo login 3 days
-⋅⋅* Users can sign up, sign in, log out
+* Users can sign up, sign in, log out
 ⋅⋅* Users can use a demo login to try the site
 ⋅⋅* Users can't use certain features without logging in, writing reviews and comments
 
