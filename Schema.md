@@ -26,7 +26,7 @@
 |---|---|---|
 | `id`  |  bigint | not null  |
 |  `name` | string  |  not null |
-| `locations`  | string  |  not null |
+| `location`  | string  |  not null |
 |  `category` | string  |  not null |
 | `hours`  | string  |  not null |
 | `created_at`  |  datetime |  not null |
