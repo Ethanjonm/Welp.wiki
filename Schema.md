@@ -40,7 +40,10 @@
 |---|---|---|
 | `id`  |  bigint | not null  |
 |  `name` | string  |  not null |
-| `location`  | string  |  not null |
+| `city`  | string  |  not null |
+| `state`  | string  | not null |
+| `phone_number`  | string  | not null |
+|  `price_range` | string  |  not null |
 |  `category` | string  |  not null |
 | `hours`  | string  |  not null |
 | `created_at`  |  datetime |  not null |
