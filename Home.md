@@ -7,3 +7,7 @@ Welcome to the Yelp-Clone wiki!
 - [Schema](https://github.com/Ethanjonm/Yelp-Clone/wiki/Schema)
 
 - [Sample State](Sample-State)
+
+- [Frontend](Backend)
+
+- [Backend](Frontend)
