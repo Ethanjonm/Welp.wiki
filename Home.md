@@ -10,4 +10,4 @@ Welcome to the Yelp-Clone wiki!
 
 - [Frontend](Backend)
 
-- [Backend](Frontend)
+- [Backend Routes](https://github.com/Ethanjonm/Yelp-Clone/wiki/Backend-Routes)
