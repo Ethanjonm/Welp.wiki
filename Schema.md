@@ -24,10 +24,16 @@
 | `id` | bigint |  not null, primary key |
 |  `body` | text  |  not null |
 |  `rating` |  integer |  not null |
-|  `user_id` | integer  |  not null |
-| `business_id`  |  integer |  not null |
+|  `user_id` | integer  |  not null, indexed, foreign key |
+| `business_id`  |  integer |  not null, indexed, foreign key |
 |  `created_at` | datetime  |  not null |
 | `updated_at`  | datetime  | not null  |
+
+
+- index on `user_id`
+- index on `business_id`
+- `belongs_to user`
+- `belongs_to business`
 
 ## `business`
 |  column name | data type  |  details |
@@ -39,3 +45,6 @@
 | `hours`  | string  |  not null |
 | `created_at`  |  datetime |  not null |
 |  `updated_at` |  datetime | not null  |
+
+- index on `name`
+
