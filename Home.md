@@ -8,6 +8,6 @@ Welcome to the Yelp-Clone wiki!
 
 - [Sample State](Sample-State)
 
-- [Frontend](Backend)
+- [Frontend Routes](https://github.com/Ethanjonm/Yelp-Clone/wiki/Frontend-Routes)
 
 - [Backend Routes](https://github.com/Ethanjonm/Yelp-Clone/wiki/Backend-Routes)
