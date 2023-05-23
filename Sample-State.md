@@ -26,5 +26,4 @@
         reviews:["7"],
         reviewsBusinesses:["55"]
       }
-    },
-{ wqew}
+    }
