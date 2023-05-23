@@ -20,3 +20,14 @@
 | `business_id`  |  integer |  not null |
 |  `created_at` | datetime  |  not null |
 | `updated_at`  | datetime  | not null  |
+
+## `business`
+|  column name | data type  |  details |
+|---|---|---|
+| `id`  |  bigint | not null  |
+|  `name` | string  |  not null |
+| `locations`  | string  |  not null |
+|  `category` | string  |  not null |
+| `hours`  | string  |  not null |
+| `created_at`  |  datetime |  not null |
+|  `updated_at` |  datetime | not null  |
