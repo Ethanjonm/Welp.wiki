@@ -24,12 +24,14 @@
     business: {
       11: {
         id: 11,
-        name: "Heaven's Kitchen",
+        name: "Luke's Kitchen",
         city:"New York City",
         state:"New York",
         phone_number:"123-456-7890",
         price_range:"$$",
-        category:"thai",
+        latitude:"40.730610"
+        longitude:"-73.935242"
+        category:"pizza",
         reviews:["21","29"],
         reviewers:["1","2"],
         review_rating:5,
@@ -38,11 +40,13 @@
       },
       25: {
         id:25,
-        name: "Taco Let's Go",
+        name: "Nacho place",
         city:"Queens",
         state:"New York",
         phone_number:"917-456-7890",
         price_range:"$",
+        latitude:"40.730610"
+        longitude:"-73.935242"
         category:"Mexican",
         reviews:["12","22"],
         reviewers:["1","2"],
