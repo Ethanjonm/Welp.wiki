@@ -29,8 +29,8 @@
         state:"New York",
         phone_number:"123-456-7890",
         price_range:"$$",
-        latitude:"40.730610"
-        longitude:"-73.935242"
+        latitude:"40.730610",
+        longitude:"-73.935242",
         category:"pizza",
         reviews:["21","29"],
         reviewers:["1","2"],
@@ -45,8 +45,8 @@
         state:"New York",
         phone_number:"917-456-7890",
         price_range:"$",
-        latitude:"40.730610"
-        longitude:"-73.935242"
+        latitude:"40.730610",
+        longitude:"-73.935242",
         category:"Mexican",
         reviews:["12","22"],
         reviewers:["1","2"],
