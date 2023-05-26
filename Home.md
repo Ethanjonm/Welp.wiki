@@ -2,6 +2,8 @@ Welcome to the Yelp-Clone wiki!
 
 # Clone Design Documents
 
+- [Live Link](https://www.yelp.com/)
+
 - [Feature List](https://github.com/Ethanjonm/Yelp-Clone/wiki/Feature-List)
 
 - [Schema](https://github.com/Ethanjonm/Yelp-Clone/wiki/Schema)
